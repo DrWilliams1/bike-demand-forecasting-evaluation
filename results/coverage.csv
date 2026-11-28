@@ -1,0 +1,4 @@
+split,grid_labels,observed_targets,eligible_rows,excluded_observed_rows,coverage_pct
+train,11664,11539,11116,423,96.33417107201664
+validation,2952,2952,2952,0,100.0
+test,2928,2888,2818,70,97.57617728531856
